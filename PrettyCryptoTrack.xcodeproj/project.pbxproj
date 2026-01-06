@@ -6,23 +6,128 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C26537462F0C19B30058F173 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C265372E2F0C19B30058F173 /* LaunchScreen.storyboard */; };
+		C26537472F0C19B30058F173 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C26537412F0C19B30058F173 /* Assets.xcassets */; };
+		C26537482F0C19B30058F173 /* CircleButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265370A2F0C19B30058F173 /* CircleButtonView.swift */; };
+		C26537492F0C19B30058F173 /* CircleButtonAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265370C2F0C19B30058F173 /* CircleButtonAnimationView.swift */; };
+		C265374A2F0C19B30058F173 /* CoinImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265370E2F0C19B30058F173 /* CoinImageView.swift */; };
+		C265374B2F0C19B30058F173 /* CoinLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537102F0C19B30058F173 /* CoinLogoView.swift */; };
+		C265374C2F0C19B30058F173 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537112F0C19B30058F173 /* SearchBarView.swift */; };
+		C265374D2F0C19B30058F173 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537122F0C19B30058F173 /* StatsView.swift */; };
+		C265374E2F0C19B30058F173 /* XMarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537132F0C19B30058F173 /* XMarkView.swift */; };
+		C265374F2F0C19B30058F173 /* DetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537152F0C19B30058F173 /* DetailViewModel.swift */; };
+		C26537502F0C19B30058F173 /* ChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537172F0C19B30058F173 /* ChartView.swift */; };
+		C26537512F0C19B30058F173 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537182F0C19B30058F173 /* DetailView.swift */; };
+		C26537522F0C19B30058F173 /* CoinImageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265371B2F0C19B30058F173 /* CoinImageViewModel.swift */; };
+		C26537532F0C19B30058F173 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265371C2F0C19B30058F173 /* HomeViewModel.swift */; };
+		C26537542F0C19B30058F173 /* CoinRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265371E2F0C19B30058F173 /* CoinRowView.swift */; };
+		C26537552F0C19B30058F173 /* HomeStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265371F2F0C19B30058F173 /* HomeStatsView.swift */; };
+		C26537562F0C19B30058F173 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537202F0C19B30058F173 /* HomeView.swift */; };
+		C26537572F0C19B30058F173 /* PortfolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537212F0C19B30058F173 /* PortfolioView.swift */; };
+		C26537592F0C19B30058F173 /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537282F0C19B30058F173 /* Color.swift */; };
+		C265375A2F0C19B30058F173 /* Double.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537292F0C19B30058F173 /* Double.swift */; };
+		C265375B2F0C19B30058F173 /* PreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265372A2F0C19B30058F173 /* PreviewProvider.swift */; };
+		C265375C2F0C19B30058F173 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265372B2F0C19B30058F173 /* String.swift */; };
+		C265375D2F0C19B30058F173 /* UIApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265372C2F0C19B30058F173 /* UIApplication.swift */; };
+		C265375E2F0C19B30058F173 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265372F2F0C19B30058F173 /* LaunchView.swift */; };
+		C265375F2F0C19B30058F173 /* Coin.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537312F0C19B30058F173 /* Coin.swift */; };
+		C26537602F0C19B30058F173 /* CoinDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537322F0C19B30058F173 /* CoinDetail.swift */; };
+		C26537612F0C19B30058F173 /* Crypto.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C26537332F0C19B30058F173 /* Crypto.xcdatamodeld */; };
+		C26537622F0C19B30058F173 /* MarketData.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537342F0C19B30058F173 /* MarketData.swift */; };
+		C26537632F0C19B30058F173 /* Statistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537352F0C19B30058F173 /* Statistics.swift */; };
+		C26537642F0C19B30058F173 /* CoinDetailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537372F0C19B30058F173 /* CoinDetailService.swift */; };
+		C26537652F0C19B30058F173 /* CoinImageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537382F0C19B30058F173 /* CoinImageService.swift */; };
+		C26537662F0C19B30058F173 /* CoinService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537392F0C19B30058F173 /* CoinService.swift */; };
+		C26537672F0C19B30058F173 /* MarketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265373A2F0C19B30058F173 /* MarketService.swift */; };
+		C26537682F0C19B30058F173 /* PortfolioDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265373B2F0C19B30058F173 /* PortfolioDataService.swift */; };
+		C26537692F0C19B30058F173 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265373D2F0C19B30058F173 /* HapticManager.swift */; };
+		C265376A2F0C19B30058F173 /* LocalFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265373E2F0C19B30058F173 /* LocalFileManager.swift */; };
+		C265376B2F0C19B30058F173 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265373F2F0C19B30058F173 /* NetworkManager.swift */; };
+		C265376C2F0C19B30058F173 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537422F0C19B30058F173 /* OnboardingView.swift */; };
+		C265376D2F0C19B30058F173 /* PrettyCryptoTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537432F0C19B30058F173 /* PrettyCryptoTrackApp.swift */; };
+		C26537962F0CDD340058F173 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = C26537952F0CDD340058F173 /* RealmSwift */; };
+		C26537982F0CDD610058F173 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537972F0CDD610058F173 /* RootTabView.swift */; };
+		C26537B42F0CDEA70058F173 /* FoodModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265379B2F0CDEA70058F173 /* FoodModel.swift */; };
+		C26537B52F0CDEA70058F173 /* FoodDataServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265379A2F0CDEA70058F173 /* FoodDataServiceProtocol.swift */; };
+		C26537B62F0CDEA70058F173 /* FoodInputParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537AF2F0CDEA70058F173 /* FoodInputParser.swift */; };
+		C26537B82F0CDEA70058F173 /* FoodViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A32F0CDEA70058F173 /* FoodViewModel.swift */; };
+		C26537B92F0CDEA70058F173 /* SunmaitTestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537992F0CDEA70058F173 /* SunmaitTestApp.swift */; };
+		C26537BA2F0CDEA70058F173 /* Header.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A92F0CDEA70058F173 /* Header.swift */; };
+		C26537BB2F0CDEA70058F173 /* EditItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A62F0CDEA70058F173 /* EditItemView.swift */; };
+		C26537BC2F0CDEA70058F173 /* TotalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537AB2F0CDEA70058F173 /* TotalView.swift */; };
+		C26537BD2F0CDEA70058F173 /* FoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A42F0CDEA70058F173 /* FoodView.swift */; };
+		C26537BE2F0CDEA70058F173 /* RealmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C265379F2F0CDEA70058F173 /* RealmService.swift */; };
+		C26537BF2F0CDEA70058F173 /* EditItemVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A72F0CDEA70058F173 /* EditItemVM.swift */; };
+		C26537C02F0CDEA70058F173 /* FoodList.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537AC2F0CDEA70058F173 /* FoodList.swift */; };
+		C26537C12F0CDEA70058F173 /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537A22F0CDEA70058F173 /* PhotoPicker.swift */; };
+		C26537C22F0CDEA70058F173 /* InputRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = C26537AA2F0CDEA70058F173 /* InputRow.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		C265369F2F0C19810058F173 /* PrettyCryptoTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PrettyCryptoTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C265370A2F0C19B30058F173 /* CircleButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleButtonView.swift; sourceTree = "<group>"; };
+		C265370C2F0C19B30058F173 /* CircleButtonAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleButtonAnimationView.swift; sourceTree = "<group>"; };
+		C265370E2F0C19B30058F173 /* CoinImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinImageView.swift; sourceTree = "<group>"; };
+		C26537102F0C19B30058F173 /* CoinLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinLogoView.swift; sourceTree = "<group>"; };
+		C26537112F0C19B30058F173 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
+		C26537122F0C19B30058F173 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		C26537132F0C19B30058F173 /* XMarkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMarkView.swift; sourceTree = "<group>"; };
+		C26537152F0C19B30058F173 /* DetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewModel.swift; sourceTree = "<group>"; };
+		C26537172F0C19B30058F173 /* ChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartView.swift; sourceTree = "<group>"; };
+		C26537182F0C19B30058F173 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		C265371B2F0C19B30058F173 /* CoinImageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinImageViewModel.swift; sourceTree = "<group>"; };
+		C265371C2F0C19B30058F173 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		C265371E2F0C19B30058F173 /* CoinRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinRowView.swift; sourceTree = "<group>"; };
+		C265371F2F0C19B30058F173 /* HomeStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStatsView.swift; sourceTree = "<group>"; };
+		C26537202F0C19B30058F173 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C26537212F0C19B30058F173 /* PortfolioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioView.swift; sourceTree = "<group>"; };
+		C26537282F0C19B30058F173 /* Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color.swift; sourceTree = "<group>"; };
+		C26537292F0C19B30058F173 /* Double.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Double.swift; sourceTree = "<group>"; };
+		C265372A2F0C19B30058F173 /* PreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewProvider.swift; sourceTree = "<group>"; };
+		C265372B2F0C19B30058F173 /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
+		C265372C2F0C19B30058F173 /* UIApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIApplication.swift; sourceTree = "<group>"; };
+		C265372E2F0C19B30058F173 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C265372F2F0C19B30058F173 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+		C26537312F0C19B30058F173 /* Coin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coin.swift; sourceTree = "<group>"; };
+		C26537322F0C19B30058F173 /* CoinDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetail.swift; sourceTree = "<group>"; };
+		C26537342F0C19B30058F173 /* MarketData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketData.swift; sourceTree = "<group>"; };
+		C26537352F0C19B30058F173 /* Statistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Statistics.swift; sourceTree = "<group>"; };
+		C26537372F0C19B30058F173 /* CoinDetailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailService.swift; sourceTree = "<group>"; };
+		C26537382F0C19B30058F173 /* CoinImageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinImageService.swift; sourceTree = "<group>"; };
+		C26537392F0C19B30058F173 /* CoinService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinService.swift; sourceTree = "<group>"; };
+		C265373A2F0C19B30058F173 /* MarketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketService.swift; sourceTree = "<group>"; };
+		C265373B2F0C19B30058F173 /* PortfolioDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioDataService.swift; sourceTree = "<group>"; };
+		C265373D2F0C19B30058F173 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		C265373E2F0C19B30058F173 /* LocalFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalFileManager.swift; sourceTree = "<group>"; };
+		C265373F2F0C19B30058F173 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		C26537412F0C19B30058F173 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C26537422F0C19B30058F173 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C26537432F0C19B30058F173 /* PrettyCryptoTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettyCryptoTrackApp.swift; sourceTree = "<group>"; };
+		C26537452F0C19B30058F173 /* Crypto.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Crypto.xcdatamodel; sourceTree = "<group>"; };
+		C26537972F0CDD610058F173 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		C26537992F0CDEA70058F173 /* SunmaitTestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunmaitTestApp.swift; sourceTree = "<group>"; };
+		C265379A2F0CDEA70058F173 /* FoodDataServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDataServiceProtocol.swift; sourceTree = "<group>"; };
+		C265379B2F0CDEA70058F173 /* FoodModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodModel.swift; sourceTree = "<group>"; };
+		C265379F2F0CDEA70058F173 /* RealmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmService.swift; sourceTree = "<group>"; };
+		C26537A22F0CDEA70058F173 /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPicker.swift; sourceTree = "<group>"; };
+		C26537A32F0CDEA70058F173 /* FoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodViewModel.swift; sourceTree = "<group>"; };
+		C26537A42F0CDEA70058F173 /* FoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodView.swift; sourceTree = "<group>"; };
+		C26537A62F0CDEA70058F173 /* EditItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditItemView.swift; sourceTree = "<group>"; };
+		C26537A72F0CDEA70058F173 /* EditItemVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditItemVM.swift; sourceTree = "<group>"; };
+		C26537A92F0CDEA70058F173 /* Header.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Header.swift; sourceTree = "<group>"; };
+		C26537AA2F0CDEA70058F173 /* InputRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputRow.swift; sourceTree = "<group>"; };
+		C26537AB2F0CDEA70058F173 /* TotalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TotalView.swift; sourceTree = "<group>"; };
+		C26537AC2F0CDEA70058F173 /* FoodList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodList.swift; sourceTree = "<group>"; };
+		C26537AF2F0CDEA70058F173 /* FoodInputParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodInputParser.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		C26536A12F0C19810058F173 /* PrettyCryptoTrack */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PrettyCryptoTrack;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		C265369C2F0C19810058F173 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C26537962F0CDD340058F173 /* RealmSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +137,7 @@
 		C26536962F0C19810058F173 = {
 			isa = PBXGroup;
 			children = (
-				C26536A12F0C19810058F173 /* PrettyCryptoTrack */,
+				C26537442F0C19B30058F173 /* PrettyCryptoTrack */,
 				C26536A02F0C19810058F173 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +148,267 @@
 				C265369F2F0C19810058F173 /* PrettyCryptoTrack.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		C265370B2F0C19B30058F173 /* CircleButton */ = {
+			isa = PBXGroup;
+			children = (
+				C265370A2F0C19B30058F173 /* CircleButtonView.swift */,
+			);
+			path = CircleButton;
+			sourceTree = "<group>";
+		};
+		C265370D2F0C19B30058F173 /* CircleButtonView */ = {
+			isa = PBXGroup;
+			children = (
+				C265370C2F0C19B30058F173 /* CircleButtonAnimationView.swift */,
+			);
+			path = CircleButtonView;
+			sourceTree = "<group>";
+		};
+		C265370F2F0C19B30058F173 /* CoinImage */ = {
+			isa = PBXGroup;
+			children = (
+				C265370E2F0C19B30058F173 /* CoinImageView.swift */,
+			);
+			path = CoinImage;
+			sourceTree = "<group>";
+		};
+		C26537142F0C19B30058F173 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C265370B2F0C19B30058F173 /* CircleButton */,
+				C265370D2F0C19B30058F173 /* CircleButtonView */,
+				C265370F2F0C19B30058F173 /* CoinImage */,
+				C26537102F0C19B30058F173 /* CoinLogoView.swift */,
+				C26537112F0C19B30058F173 /* SearchBarView.swift */,
+				C26537122F0C19B30058F173 /* StatsView.swift */,
+				C26537132F0C19B30058F173 /* XMarkView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C26537162F0C19B30058F173 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C26537152F0C19B30058F173 /* DetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C26537192F0C19B30058F173 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C26537172F0C19B30058F173 /* ChartView.swift */,
+				C26537182F0C19B30058F173 /* DetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C265371A2F0C19B30058F173 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				C26537162F0C19B30058F173 /* ViewModels */,
+				C26537192F0C19B30058F173 /* Views */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		C265371D2F0C19B30058F173 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C265371B2F0C19B30058F173 /* CoinImageViewModel.swift */,
+				C265371C2F0C19B30058F173 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C26537222F0C19B30058F173 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C265371E2F0C19B30058F173 /* CoinRowView.swift */,
+				C265371F2F0C19B30058F173 /* HomeStatsView.swift */,
+				C26537202F0C19B30058F173 /* HomeView.swift */,
+				C26537212F0C19B30058F173 /* PortfolioView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C26537232F0C19B30058F173 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				C265371D2F0C19B30058F173 /* ViewModels */,
+				C26537222F0C19B30058F173 /* Views */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		C26537272F0C19B30058F173 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				C26537142F0C19B30058F173 /* Components */,
+				C265371A2F0C19B30058F173 /* Detail */,
+				C26537232F0C19B30058F173 /* Home */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C265372D2F0C19B30058F173 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				C26537282F0C19B30058F173 /* Color.swift */,
+				C26537292F0C19B30058F173 /* Double.swift */,
+				C265372A2F0C19B30058F173 /* PreviewProvider.swift */,
+				C265372B2F0C19B30058F173 /* String.swift */,
+				C265372C2F0C19B30058F173 /* UIApplication.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		C26537302F0C19B30058F173 /* Launch */ = {
+			isa = PBXGroup;
+			children = (
+				C265372E2F0C19B30058F173 /* LaunchScreen.storyboard */,
+				C265372F2F0C19B30058F173 /* LaunchView.swift */,
+			);
+			path = Launch;
+			sourceTree = "<group>";
+		};
+		C26537362F0C19B30058F173 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C26537312F0C19B30058F173 /* Coin.swift */,
+				C26537322F0C19B30058F173 /* CoinDetail.swift */,
+				C26537332F0C19B30058F173 /* Crypto.xcdatamodeld */,
+				C26537342F0C19B30058F173 /* MarketData.swift */,
+				C26537352F0C19B30058F173 /* Statistics.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C265373C2F0C19B30058F173 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				C26537372F0C19B30058F173 /* CoinDetailService.swift */,
+				C26537382F0C19B30058F173 /* CoinImageService.swift */,
+				C26537392F0C19B30058F173 /* CoinService.swift */,
+				C265373A2F0C19B30058F173 /* MarketService.swift */,
+				C265373B2F0C19B30058F173 /* PortfolioDataService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		C26537402F0C19B30058F173 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				C265373D2F0C19B30058F173 /* HapticManager.swift */,
+				C265373E2F0C19B30058F173 /* LocalFileManager.swift */,
+				C265373F2F0C19B30058F173 /* NetworkManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		C26537442F0C19B30058F173 /* PrettyCryptoTrack */ = {
+			isa = PBXGroup;
+			children = (
+				C26537272F0C19B30058F173 /* Core */,
+				C265372D2F0C19B30058F173 /* Extensions */,
+				C26537302F0C19B30058F173 /* Launch */,
+				C26537362F0C19B30058F173 /* Models */,
+				C265373C2F0C19B30058F173 /* Service */,
+				C26537402F0C19B30058F173 /* Utilities */,
+				C26537412F0C19B30058F173 /* Assets.xcassets */,
+				C26537422F0C19B30058F173 /* OnboardingView.swift */,
+				C26537432F0C19B30058F173 /* PrettyCryptoTrackApp.swift */,
+				C26537972F0CDD610058F173 /* RootTabView.swift */,
+				C26537B22F0CDEA70058F173 /* SunmaitTest */,
+			);
+			path = PrettyCryptoTrack;
+			sourceTree = "<group>";
+		};
+		C265379C2F0CDEA70058F173 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				C265379B2F0CDEA70058F173 /* FoodModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		C26537A02F0CDEA70058F173 /* RealmService */ = {
+			isa = PBXGroup;
+			children = (
+				C265379F2F0CDEA70058F173 /* RealmService.swift */,
+			);
+			path = RealmService;
+			sourceTree = "<group>";
+		};
+		C26537A12F0CDEA70058F173 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				C265379A2F0CDEA70058F173 /* FoodDataServiceProtocol.swift */,
+				C265379C2F0CDEA70058F173 /* Model */,
+				C26537A02F0CDEA70058F173 /* RealmService */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		C26537A52F0CDEA70058F173 /* Food */ = {
+			isa = PBXGroup;
+			children = (
+				C26537A32F0CDEA70058F173 /* FoodViewModel.swift */,
+				C26537A42F0CDEA70058F173 /* FoodView.swift */,
+			);
+			path = Food;
+			sourceTree = "<group>";
+		};
+		C26537A82F0CDEA70058F173 /* EditItem */ = {
+			isa = PBXGroup;
+			children = (
+				C26537A62F0CDEA70058F173 /* EditItemView.swift */,
+				C26537A72F0CDEA70058F173 /* EditItemVM.swift */,
+			);
+			path = EditItem;
+			sourceTree = "<group>";
+		};
+		C26537AD2F0CDEA70058F173 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C26537A92F0CDEA70058F173 /* Header.swift */,
+				C26537AA2F0CDEA70058F173 /* InputRow.swift */,
+				C26537AB2F0CDEA70058F173 /* TotalView.swift */,
+				C26537AC2F0CDEA70058F173 /* FoodList.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C26537AE2F0CDEA70058F173 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C26537A22F0CDEA70058F173 /* PhotoPicker.swift */,
+				C26537A52F0CDEA70058F173 /* Food */,
+				C26537A82F0CDEA70058F173 /* EditItem */,
+				C26537AD2F0CDEA70058F173 /* Components */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		C26537B02F0CDEA70058F173 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				C26537AF2F0CDEA70058F173 /* FoodInputParser.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+		C26537B22F0CDEA70058F173 /* SunmaitTest */ = {
+			isa = PBXGroup;
+			children = (
+				C26537992F0CDEA70058F173 /* SunmaitTestApp.swift */,
+				C26537A12F0CDEA70058F173 /* Service */,
+				C26537AE2F0CDEA70058F173 /* View */,
+				C26537B02F0CDEA70058F173 /* Utility */,
+			);
+			path = SunmaitTest;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,11 +426,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				C26536A12F0C19810058F173 /* PrettyCryptoTrack */,
-			);
 			name = PrettyCryptoTrack;
 			packageProductDependencies = (
+				C26537952F0CDD340058F173 /* RealmSwift */,
 			);
 			productName = PrettyCryptoTrack;
 			productReference = C265369F2F0C19810058F173 /* PrettyCryptoTrack.app */;
@@ -94,6 +458,9 @@
 			);
 			mainGroup = C26536962F0C19810058F173;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C26537942F0CDD340058F173 /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C26536A02F0C19810058F173 /* Products */;
 			projectDirPath = "";
@@ -109,6 +476,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C26537462F0C19B30058F173 /* LaunchScreen.storyboard in Resources */,
+				C26537472F0C19B30058F173 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +488,58 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C26537482F0C19B30058F173 /* CircleButtonView.swift in Sources */,
+				C26537492F0C19B30058F173 /* CircleButtonAnimationView.swift in Sources */,
+				C265374A2F0C19B30058F173 /* CoinImageView.swift in Sources */,
+				C265374B2F0C19B30058F173 /* CoinLogoView.swift in Sources */,
+				C265374C2F0C19B30058F173 /* SearchBarView.swift in Sources */,
+				C265374D2F0C19B30058F173 /* StatsView.swift in Sources */,
+				C265374E2F0C19B30058F173 /* XMarkView.swift in Sources */,
+				C265374F2F0C19B30058F173 /* DetailViewModel.swift in Sources */,
+				C26537502F0C19B30058F173 /* ChartView.swift in Sources */,
+				C26537512F0C19B30058F173 /* DetailView.swift in Sources */,
+				C26537522F0C19B30058F173 /* CoinImageViewModel.swift in Sources */,
+				C26537532F0C19B30058F173 /* HomeViewModel.swift in Sources */,
+				C26537542F0C19B30058F173 /* CoinRowView.swift in Sources */,
+				C26537552F0C19B30058F173 /* HomeStatsView.swift in Sources */,
+				C26537562F0C19B30058F173 /* HomeView.swift in Sources */,
+				C26537572F0C19B30058F173 /* PortfolioView.swift in Sources */,
+				C26537592F0C19B30058F173 /* Color.swift in Sources */,
+				C265375A2F0C19B30058F173 /* Double.swift in Sources */,
+				C265375B2F0C19B30058F173 /* PreviewProvider.swift in Sources */,
+				C265375C2F0C19B30058F173 /* String.swift in Sources */,
+				C265375D2F0C19B30058F173 /* UIApplication.swift in Sources */,
+				C265375E2F0C19B30058F173 /* LaunchView.swift in Sources */,
+				C265375F2F0C19B30058F173 /* Coin.swift in Sources */,
+				C26537602F0C19B30058F173 /* CoinDetail.swift in Sources */,
+				C26537612F0C19B30058F173 /* Crypto.xcdatamodeld in Sources */,
+				C26537622F0C19B30058F173 /* MarketData.swift in Sources */,
+				C26537632F0C19B30058F173 /* Statistics.swift in Sources */,
+				C26537642F0C19B30058F173 /* CoinDetailService.swift in Sources */,
+				C26537652F0C19B30058F173 /* CoinImageService.swift in Sources */,
+				C26537662F0C19B30058F173 /* CoinService.swift in Sources */,
+				C26537672F0C19B30058F173 /* MarketService.swift in Sources */,
+				C26537682F0C19B30058F173 /* PortfolioDataService.swift in Sources */,
+				C26537982F0CDD610058F173 /* RootTabView.swift in Sources */,
+				C26537692F0C19B30058F173 /* HapticManager.swift in Sources */,
+				C265376A2F0C19B30058F173 /* LocalFileManager.swift in Sources */,
+				C26537B42F0CDEA70058F173 /* FoodModel.swift in Sources */,
+				C26537B52F0CDEA70058F173 /* FoodDataServiceProtocol.swift in Sources */,
+				C26537B62F0CDEA70058F173 /* FoodInputParser.swift in Sources */,
+				C26537B82F0CDEA70058F173 /* FoodViewModel.swift in Sources */,
+				C26537B92F0CDEA70058F173 /* SunmaitTestApp.swift in Sources */,
+				C26537BA2F0CDEA70058F173 /* Header.swift in Sources */,
+				C26537BB2F0CDEA70058F173 /* EditItemView.swift in Sources */,
+				C26537BC2F0CDEA70058F173 /* TotalView.swift in Sources */,
+				C26537BD2F0CDEA70058F173 /* FoodView.swift in Sources */,
+				C26537BE2F0CDEA70058F173 /* RealmService.swift in Sources */,
+				C26537BF2F0CDEA70058F173 /* EditItemVM.swift in Sources */,
+				C26537C02F0CDEA70058F173 /* FoodList.swift in Sources */,
+				C26537C12F0CDEA70058F173 /* PhotoPicker.swift in Sources */,
+				C26537C22F0CDEA70058F173 /* InputRow.swift in Sources */,
+				C265376B2F0C19B30058F173 /* NetworkManager.swift in Sources */,
+				C265376C2F0C19B30058F173 /* OnboardingView.swift in Sources */,
+				C265376D2F0C19B30058F173 /* PrettyCryptoTrackApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -261,6 +682,8 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -269,12 +692,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ios.module.test.IPAPP.PrettyCryptoTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -293,6 +720,8 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -301,12 +730,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ios.module.test.IPAPP.PrettyCryptoTrack;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -332,6 +765,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C26537942F0CDD340058F173 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C26537952F0CDD340058F173 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C26537942F0CDD340058F173 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		C26537332F0C19B30058F173 /* Crypto.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C26537452F0C19B30058F173 /* Crypto.xcdatamodel */,
+			);
+			currentVersion = C26537452F0C19B30058F173 /* Crypto.xcdatamodel */;
+			path = Crypto.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = C26536972F0C19810058F173 /* Project object */;
 }
